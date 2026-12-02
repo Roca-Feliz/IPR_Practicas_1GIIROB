@@ -19,5 +19,5 @@ Para resolver esta práctica he creado una biblioteca local. Todo el código est
     Si os interesa entender al completo las funciones o queréis cambiar algo de estas sabed que están totalmente comentadas para entender
 
 Para poder ejecutar la práctica hay que seguir este order:
-1. Declarar la biblioteca local en el código del ejercicio. En las resoluciones que proporciono ya está incluida, pero si vas a hacer tu solución usando la biblioteca acuérdate de escribir '#include "practica7.h"
+1. Declarar la biblioteca local en el código del ejercicio. En las resoluciones que proporciono ya está incluida, pero si vais a hacer vuestra propia solución usando la biblioteca acordaros de escribir '#include "practica7.h"
 2. Al compilar incluir "practica7.c" justo a la derecha del nombre del fichero con el código fuente y a la izquierda del '-o'. Esta parte la debeis hacer sí o sí. Si no se hace dará error.
