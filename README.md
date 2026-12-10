@@ -1,5 +1,8 @@
-# IPR_Practica7_BuscaMinas_1-GIIROB
-Resolución de la practica de IPR nº7 con comentarios y sin parte opcional. Biblioteca con funciones incluida.
+# IPR_Practica7_BuscaMinas_1GIIROB
+Resolución de la 7º práctica de la asignatura IPR de 1ºGIIROB(ETSINF,UPV)
+Comentarios incluidos.
+Parte opcional no incluida. 
+Biblioteca con funciones incluida.
 
 Para resolver esta práctica he creado una biblioteca local. Todo el código está comentado, pero conviene indicar qué es cada archivo:
 
