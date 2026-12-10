@@ -1,4 +1,4 @@
-Practica5 - Parking Avanzado
+# Practica 5 - Parking Medio
 
 Resolución de la 5º práctica de la asignatura IPR de 1ºGIIROB(ETSINF,UPV) 
 Comentarios incluidos. 
